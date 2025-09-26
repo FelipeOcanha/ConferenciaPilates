@@ -1,0 +1,14 @@
+﻿################################################################################
+# Este arquivo .gitignore foi criado automaticamente pelo Microsoft(R) Visual Studio.
+################################################################################
+
+/bin/Debug/net8.0
+/.vs/ConferenciaPilates/CopilotIndices/17.14.1231.31060
+/.vs/ConferenciaPilates/FileContentIndex
+/.vs/ConferenciaPilates/v17
+/obj/Debug/net8.0
+/obj/ConferenciaPilates.csproj.nuget.dgspec.json
+/obj/ConferenciaPilates.csproj.nuget.g.props
+/obj/ConferenciaPilates.csproj.nuget.g.targets
+/obj/project.assets.json
+/obj/project.nuget.cache
